@@ -17,3 +17,6 @@ pip install -r requirements.txt
 
 # Run the script
 python feature_engineering_llms.py
+```
+
+The script trains the same logistic regression on 5,000 IMDb reviews, first with TF-IDF features and then with embeddings, and prints a classification report for each. The LLM-generated features are a fixed example; the OpenAI call is commented out, so no API key is needed.
